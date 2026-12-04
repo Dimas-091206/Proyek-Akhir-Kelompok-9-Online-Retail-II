@@ -7,7 +7,7 @@ Menjalankan di komputer sendiri:  streamlit run app.py
 """
 
 import json
-
+from pathlib import Path
 import joblib
 import pandas as pd
 import streamlit as st
@@ -16,11 +16,13 @@ st.set_page_config(page_title='Prediksi Asal Negara Pelanggan', layout='centered
                    initial_sidebar_state='expanded')
 
 
+BASE_DIR = Path(__file__).resolve().parent  # <-- TAMBAHKAN BARIS INI
+
 @st.cache_resource
 def muat_artefak():
     """Dimuat satu kali saja selama aplikasi hidup, bukan setiap interaksi."""
-    model = joblib.load('model_terpilih.joblib')
-    with open('metadata.json', encoding='utf-8') as f:
+    model = joblib.load(BASE_DIR / 'model_terpilih.joblib')  # <-- UBAH
+    with open(BASE_DIR / 'metadata.json', encoding='utf-8') as f:  # <-- UBAH
         meta = json.load(f)
     return model, meta
 
