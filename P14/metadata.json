@@ -1,0 +1,81 @@
+{
+  "nama_model": "Varian 2 — penyetelan k-NN",
+  "tanggal_dibuat": "2026-12-04",
+  "versi_sklearn": "1.9.1",
+  "kolom_input": [
+    "recency",
+    "frekuensi",
+    "total_belanja",
+    "produk_unik",
+    "total_item",
+    "n_faktur_batal"
+  ],
+  "fitur_numerik": [
+    "recency",
+    "frekuensi",
+    "total_belanja",
+    "produk_unik",
+    "total_item",
+    "n_faktur_batal"
+  ],
+  "fitur_kategorik": [],
+  "nilai_kategorik": {},
+  "rentang_numerik": {
+    "recency": [
+      0.0,
+      738.0
+    ],
+    "frekuensi": [
+      1.0,
+      207.0
+    ],
+    "total_belanja": [
+      2.95,
+      580987.04
+    ],
+    "produk_unik": [
+      1.0,
+      1443.0
+    ],
+    "total_item": [
+      1.0,
+      367072.0
+    ],
+    "n_faktur_batal": [
+      0.0,
+      62.0
+    ]
+  },
+  "median_numerik": {
+    "recency": 95.0,
+    "frekuensi": 3.0,
+    "total_belanja": 848.3299999999999,
+    "produk_unik": 44.0,
+    "total_item": 480.0,
+    "n_faktur_batal": 0.0
+  },
+  "keterangan_fitur": {
+    "recency": "Hari sejak pembelian terakhir (makin kecil, makin baru)",
+    "frekuensi": "Jumlah faktur pembelian yang berbeda",
+    "total_belanja": "Total nilai pembelian dalam poundsterling (GBP)",
+    "produk_unik": "Jumlah kode produk berbeda yang pernah dibeli",
+    "total_item": "Jumlah unit seluruh pembelian",
+    "n_faktur_batal": "Jumlah faktur pembatalan"
+  },
+  "kelas": [
+    "UK",
+    "non-UK"
+  ],
+  "kelas_positif": "non-UK",
+  "metrik_uji": {
+    "accuracy": 0.895,
+    "macro_f1": 0.488,
+    "recall_non_UK": 0.0192,
+    "precision_non_UK": 0.087
+  },
+  "tolok_ukur": {
+    "accuracy": 0.9112,
+    "macro_f1": 0.4768
+  },
+  "catatan_peluang": "Peluang k-NN dihitung dari proporsi kelas pada 3 tetangga terdekat, sehingga hanya bernilai kasar (mis. 0, 1/3, 2/3, atau 1). Angka itu bukan probabilitas sebenarnya."
+}

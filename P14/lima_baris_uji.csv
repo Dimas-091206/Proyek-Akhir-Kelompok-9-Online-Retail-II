@@ -1,0 +1,6 @@
+recency,frekuensi,total_belanja,produk_unik,total_item,n_faktur_batal,y_aktual,y_prediksi_colab
+505,2,251.15,39,82,0,UK,UK
+100,6,2444.85,86,1182,0,UK,UK
+178,3,1026.18,52,446,0,UK,UK
+14,2,2466.85,83,1169,0,non-UK,non-UK
+602,1,329.22,22,450,0,UK,non-UK
