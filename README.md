@@ -35,8 +35,8 @@ Repository ini membandingkan dua algoritma klasifikasi, **k-Nearest Neighbors (k
 
 | Anggota | NIM | Peran |
 | --- | --- | --- |
-| Kurniawan Aji Saputra Romadhon | `[isi NIM]` | Varian 1: k-NN dasar |
-| Faija Kulla Azmina | `[isi NIM]` | Varian 2: penyetelan parameter k-NN |
+| Kurniawan Aji Saputra Romadhon | 2488010027 | Varian 1: k-NN dasar |
+| Faija Kulla Azmina | 2488010034 | Varian 2: penyetelan parameter k-NN |
 | Dimas Faturohman | 2488010003 | Varian 3: Naïve Bayes (algoritma pembanding) |
 
 Eksplorasi data (Tahap 1), praproses bersama (Pertemuan 12A), tabel perbandingan dan eksperimen pemilihan fitur (Pertemuan 13), serta pengemasan model dan aplikasi web (Pertemuan 14) dikerjakan bersama satu kelompok.
